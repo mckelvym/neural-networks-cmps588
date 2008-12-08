@@ -1,0 +1,154 @@
+1. successful run
+   Train IO:	 monk1
+   Test IO:	 monk1
+   Runs:	 20
+   Epochs:	 400
+   Epochs/Rec:	 1
+   Success:	 0.1
+   HidUnits:	 3
+   Weights:	 1.2
+   StartA:	 0.12
+   Ainc:	 0.02
+   Asets:	 30
+   SigSteep:	 4.0
+   Momentum:	 0.9
+
+2. Defaults - 10 runs
+   Train IO:	 monk1
+   Test IO:	 test_monk1
+   Runs:	 10
+   Epochs:	 400
+   Epochs/Rec:	 1
+   Success:	 0.1
+   HidUnits:	 4
+   Weights:	 0.2
+   StartA:	 0.12
+   Ainc:	 0.02
+   Asets:	 10
+   SigSteep:	 4.0
+   Momentum:	 0.0
+
+3. Defaults - 10 runs + 0.9 momentum
+   Train IO:	 monk1
+   Test IO:	 test_monk1
+   Runs:	 10
+   Epochs:	 400
+   Epochs/Rec:	 1
+   Success:	 0.1
+   HidUnits:	 4
+   Weights:	 0.2
+   StartA:	 0.12
+   Ainc:	 0.02
+   Asets:	 10
+   SigSteep:	 4.0
+   Momentum:	 0.9
+
+4. Defaults - 10 runs + 0.9 momentum - 1 hidU + modified A range & A inc
+   Train IO:	 monk1
+   Test IO:	 test_monk1
+   Runs:	 10
+   Epochs:	 400
+   Epochs/Rec:	 1
+   Success:	 0.1
+   HidUnits:	 3
+   Weights:	 0.2
+   StartA:	 0.02
+   Ainc:	 0.05
+   Asets:	 10
+   SigSteep:	 4.0
+   Momentum:	 0.9
+
+5. Defaults - 10 runs + 0.9 momentum - 1 hidU + modified A range +
+   modified weights range
+   Train IO:	 monk1
+   Test IO:	 test_monk1
+   Runs:	 10
+   Epochs:	 400
+   Epochs/Rec:	 1
+   Success:	 0.1
+   HidUnits:	 3
+   Weights:	 1.2
+   StartA:	 0.02
+   Ainc:	 0.02
+   Asets:	 10
+   SigSteep:	 4.0
+   Momentum:	 0.9
+
+6. Defaults - 10 runs + 0.9 momentum - 1 hidU + modified A range
+   Train IO:	 monk1
+   Test IO:	 test_monk1
+   Runs:	 10
+   Epochs:	 400
+   Epochs/Rec:	 1
+   Success:	 0.1
+   HidUnits:	 3
+   Weights:	 0.2
+   StartA:	 0.01
+   Ainc:	 0.01
+   Asets:	 10
+   SigSteep:	 4.0
+   Momentum:	 0.9
+
+7. Defaults - 10 runs + 0.9 momentum - 1 hidU + modified A range +
+   modified activation steepness
+   Train IO:	 monk1
+   Test IO:	 test_monk1
+   Runs:	 10
+   Epochs:	 400
+   Epochs/Rec:	 1
+   Success:	 0.1
+   HidUnits:	 3
+   Weights:	 0.2
+   StartA:	 0.01
+   Ainc:	 0.01
+   Asets:	 10
+   SigSteep:	 8.0
+   Momentum:	 0.9
+
+8. Defaults - 10 runs + 0.9 momentum - 1 hidU + modified A range & A
+   inc & A sets + 100 epochs
+   Train IO:	 monk1
+   Test IO:	 test_monk1
+   Runs:	 10
+   Epochs:	 500
+   Epochs/Rec:	 1
+   Success:	 0.1
+   HidUnits:	 3
+   Weights:	 0.2
+   StartA:	 0.01
+   Ainc:	 0.01
+   Asets:	 12
+   SigSteep:	 4.0
+   Momentum:	 0.9
+
+9. 
+   Train IO:	 monk1
+   Test IO:	 test_monk1
+   Runs:	 20
+   Epochs:	 1000
+   Epochs/Rec:	 1
+   Success:	 0.1
+   HidUnits:	 3
+   Weights:	 0.2
+   StartA:	 0.01
+   Ainc:	 0.01
+   Asets:	 3
+   SigSteep:	 4.0
+   Momentum:	 0.9
+
+10. 
+   Train IO:	 monk1
+   Test IO:	 test_monk1
+   Runs:	 20
+   Epochs:	 1400
+   Epochs/Rec:	 1
+   Success:	 0.1
+   HidUnits:	 3
+   Weights:	 0.2
+   StartA:	 0.02
+   Ainc:	 0.02
+   Asets:	 1
+   SigSteep:	 4.0
+   Momentum:	 0.9
+
+
